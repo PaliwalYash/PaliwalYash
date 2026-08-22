@@ -118,4 +118,4 @@ I am a Software Developer with experience in building scalable web applications,
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ⭐ Quote
-> Building scalable systems, solving real problems, and continuously learning.
+> Building scalable systems, solving real problems, and continuously learning. 
